@@ -44,7 +44,7 @@ Roda ESLint em `src/` com auto-fix (`npx eslint src/ --fix`).
 npm test
 ```
 
-**Não implementado.** O script retorna erro com mensagem `"Error: no test specified"`.
+Executa os testes de armazenamento da cidade, consulta e exibição da previsão e troca de unidade de temperatura. A suíte compila o bundle em um diretório temporário com chave fictícia e simula as respostas da OpenWeather. Basta instalar as dependências com `npm ci` antes de rodar os testes.
 
 ## Execução da aplicação
 
@@ -97,4 +97,4 @@ Consulte `.cursor/rules/git.mdc` para regras locais de versionamento.
 | `watch` | `npm run watch` | Build contínuo (watch mode) |
 | `npx-fix` | `npm run npx-fix` | ESLint com auto-fix em `src/` |
 | `install-web` | `npm run install-web` | Instala Webpack (legado) |
-| `test` | `npm test` | Placeholder — não implementado |
+| `test` | `npm test` | Testes automatizados com o runner do Node.js |
